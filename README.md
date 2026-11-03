@@ -182,7 +182,7 @@ I build and validate backtests, code strategies into MetaTrader Expert Advisors,
 and clean up market data pipelines. If you have a system you want tested honestly
 — including being told when it's dead — get in touch.
 
-**Email:** your@email.com
+**Email:** ossaichibuzoralex@gmail.com.com
 
 ---
 
