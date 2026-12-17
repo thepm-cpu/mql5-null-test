@@ -171,7 +171,7 @@ The live-account block is a safety net, not a licence to be careless with it.
 ## Related
 
 The same discipline in Python, applied to a different strategy:
-[orb-backtest-engine](../../../orb-backtest-engine) — a backtest engine with a
+[orb-backtest-engine](https://github.com/thepm-cpu/orb-backtest-engine) — a backtest engine with a
 random-walk validation harness that proves it isn't manufacturing wins.
 
 ---
@@ -182,7 +182,7 @@ I build and validate backtests, code strategies into MetaTrader Expert Advisors,
 and clean up market data pipelines. If you have a system you want tested honestly
 — including being told when it's dead — get in touch.
 
-**Email:** ossaichibuzoralex@gmail.com.com
+**Email:** ossaichibuzoralex@gmail.com
 
 ---
 
